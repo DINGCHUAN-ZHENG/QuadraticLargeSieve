@@ -1,0 +1,20 @@
+name = "QuadraticLargeSieve"
+version = "0.1.0"
+defaultTargets = ["QuadraticLargeSieve"]
+# Memory ceiling per Lean process (MB); weak = not part of the build trace.
+weakLeanArgs = ["-M6144"]
+
+[leanOptions]
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# `QuadraticLargeSieve.lean` states the main theorem; the proof is in `QuadraticLargeSieve/`.
+[[lean_lib]]
+name = "QuadraticLargeSieve"
+globs = ["QuadraticLargeSieve", "QuadraticLargeSieve.+"]
+leanOptions = { autoImplicit = true }
