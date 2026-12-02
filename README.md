@@ -107,3 +107,7 @@ dependency order; file names carry the historical prefixes `Prime…`, `PrimeHB�
 
 D. R. Heath-Brown, *A mean value estimate for real character sums*, Acta Arithmetica 72 (1995),
 no. 3, 235–275.
+
+## License
+
+Copyright (c) 2026 DINGCHUAN-ZHENG. Released under the Apache License 2.0; see [`LICENSE`](LICENSE).
